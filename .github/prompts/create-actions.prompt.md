@@ -7,6 +7,6 @@ agent: build-engineer
 **Передумови:** існують `ci.sh` та `ci.bat`.
 **Дії:** застосувати skill `github-actions`.
 **Очікувані файли:** `.github/workflows/ci.yml`.
-**Перевірка:** YAML валідний; matrix містить `ubuntu-latest`, `windows-latest`, `macos-latest`;
+**Перевірка:** YAML валідний; matrix містить `ubuntu-latest`, `windows-latest`, `macos-15`;
 у файлі немає `cmake`/`ctest` та `secrets.`.
 **Помилка:** якщо відсутній `ci.sh`/`ci.bat` — зупинитися й запропонувати `create-build`.

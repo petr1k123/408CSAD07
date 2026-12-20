@@ -43,7 +43,7 @@ CMake, юніт-тест GoogleTest, локальні скрипти CI та wor
 
 - [ ] існує виконуваний файл `hello` (`hello.exe` у Windows);
 - [ ] тест `Arithmetic.BasicAddition` проходить (`ctest` показує 100% passed);
-- [ ] `ci.yml` містить `ubuntu-latest`, `windows-latest`, `macos-latest`
+- [ ] `ci.yml` містить `ubuntu-latest`, `windows-latest`, `macos-15`
       та викликає лише `ci.sh` / `ci.bat`;
 - [ ] `git status --ignored` показує `build/` ігнорованим;
 - [ ] у дереві немає секретів;

@@ -49,7 +49,7 @@ report(all(o >= 0 for o in order) and order == sorted(order), "init виклик
 
 # 4. workflow
 wf = read(".github/workflows/ci.yml")
-for os_name in ("ubuntu-latest", "windows-latest", "macos-latest"):
+for os_name in ("ubuntu-latest", "windows-latest", "macos-15"):
     report(os_name in wf, f"ci.yml містить {os_name}")
 report("ci.sh" in wf and "ci.bat" in wf, "ci.yml запускає ci.sh та ci.bat")
 report(not re.search(r"\b(cmake|ctest)\b", wf), "ci.yml не містить прямих cmake/ctest")
